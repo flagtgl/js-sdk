@@ -1,0 +1,29 @@
+{
+  "name": "@flagtgl/js-sdk",
+  "version": "0.1.0",
+  "description": "FlagTGL JavaScript Client SDK - feature flags for web applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "feature-flags",
+    "feature-toggle",
+    "flagtgl",
+    "sdk",
+    "client"
+  ],
+  "author": "FlagTGL",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flagtgl/js-sdk.git"
+  },
+  "homepage": "https://flagtgl.com/docs",
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
